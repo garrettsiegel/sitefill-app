@@ -35,3 +35,117 @@
 }
 .phone{height:auto}
 .brand img{height:auto;aspect-ratio:1;flex:none}
+
+/* Field Notes */
+html{--ink:#101f36;--grey:#44556c;--accent:#124fdc;--soft:#f3f6fb;--blueprint:#164dd3 url(/media/plan.svg) center/cover}
+.brand,footer a,.rows a:hover b,header a:hover,.watch:hover{text-decoration:none}
+header{padding-block:20px;border:0}
+header nav{gap:32px}
+header .cta{background:var(--ink);padding:12px 18px}
+.cta,.buttons .cta{border-radius:9px;box-shadow:inset 0 1px 0 #ffffff40,0 2px 4px #12224e14}
+.brand{font-weight:750}
+.hero{background:linear-gradient(#fff 65%,#f6f9ff)}
+.hero .wrap{grid-template-columns:48% 52%;padding-block:5.3vw 6.2vw}
+.kicker,.gallery figcaption span,.walk a,.watch{display:flex;align-items:center}
+.kicker{letter-spacing:.095em;gap:11px}
+.kicker:before{content:"";width:26px;height:2px;background:currentColor}
+.hero h1{font-size:clamp(48px,5.45vw,81px);letter-spacing:-.059em;line-height:1.035}
+.hero h1 span{position:relative;white-space:nowrap}
+.mark{position:absolute;width:96%;left:1%;bottom:-.08em;height:.21em}
+.hero .intro{margin:34px 0 30px;max-width:39ch}
+.hero .buttons{gap:19px}
+.watch:before{display:none}
+.watch svg{border:1.5px solid currentColor;border-radius:100%;fill:currentColor;padding:1px}
+.watch span{font-size:.9em;color:var(--grey);font-weight:450}
+.watch:hover{color:var(--accent)}
+.field .art:before{display:none}
+.plan,.player,.end{background:var(--blueprint)}
+.plan{position:absolute;inset:4% 0;border-radius:22px;box-shadow:inset 0 0 0 1px #143da624}
+.phone{left:10%;width:40%;max-width:235px;transform:translateY(-50%) rotate(-6deg);box-shadow:0 0 0 8px #98a3b0,0 24px 44px #001c5a70}
+.field .art .paper{top:23%;right:3%;width:54%;height:65%;transform:rotate(7deg);box-shadow:0 16px 28px #07163354,0 3px white,0 5px #c8ceda}
+.pad{padding-block:clamp(64px,7vw,108px)}
+.walk{background:#0f2039;color:white}
+.walk .split{grid-template-columns:40% 52%;gap:8%}
+.walk .kicker{color:#fed069}
+.walk .split p:not(.kicker){color:#d0dced;font-size:19px;margin:24px 0 32px}
+.walk a{color:white;gap:10px;text-decoration:none;width:fit-content;border-bottom:1px solid #8499b5;padding-bottom:6px;flex-wrap:wrap}
+.walk a:hover{border-color:#ffd56a}
+.walk a span{font-size:14px;color:#c0d0e5;font-weight:400}
+.gallery{border-radius:15px;overflow:hidden;position:relative;background:#1c3453;box-shadow:0 15px 50px #0002}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:1.75;display:block;object-fit:cover}
+.gallery figcaption{padding:20px 26px;min-height:126px;line-height:1.4}
+.gallery figcaption span{font:600 13px/1.5 ui-monospace,Menlo,monospace;color:#ffcf68;letter-spacing:.08em;margin-bottom:7px}
+.controls{position:absolute;right:16px;top:16px}
+.controls button{color:white;background:#0b1931eb;border:1px solid #fff5;border-radius:50%;width:46px;height:46px;margin-left:7px;vertical-align:middle}
+.controls svg{display:block;margin:auto}
+.controls button:hover{background:var(--accent)}
+.rows a{padding:25px 0}
+.rows img,.rows.all img{border-radius:9px}
+.rows b{letter-spacing:-.025em}
+.rows small{font-size:15px;line-height:1.45}
+.rows a:after{font-size:20px;transition:translate .2s}
+.head>a:not(.cta),.faq a{font-weight:550;text-decoration:none}
+.head>a:hover,.faq a:hover,footer nav a:hover{text-decoration:underline}
+.faq h2{max-width:13ch}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:var(--accent);font-weight:400;font-size:24px}
+details[open]>summary:after{content:'−'}
+details{padding-block:22px}
+details:last-child{border-bottom:1px solid var(--line)}
+.end{background-size:720px auto;background-position:80% 35%;position:relative;isolation:isolate}
+.end:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#144ad0 22%,#144ad0ed 50%,#144ad044);z-index:-1}
+.end h2{max-width:16ch}
+footer{padding-block:44px;border-top:1px solid var(--line)}
+.detail{padding-top:72px}
+main:has(.detail){border-top:1px solid var(--line);background:linear-gradient(175deg,#eaf2ff,transparent 450px)}
+.detail h1,.demo h1{letter-spacing:-.05em;line-height:1.055}
+.detail .crumb{font-weight:550}
+.hint{border-radius:0 14px 14px 0}
+.example{border-radius:15px;background:#fff;box-shadow:0 8px 30px #23386a0c}
+.player{padding:40px 0;border-radius:20px}
+.player video{outline:5px solid #131c29;box-shadow:0 15px 30px #061a5040}
+@media(prefers-reduced-motion:no-preference){
+.gallery figure{animation:unfold .24s ease-out}
+.rows a:hover:after{translate:4px 0}
+.controls button{transition:background .2s}
+}
+@media(max-width:1050px){.hero .buttons,header nav{gap:15px}.hero .intro{max-width:95%}.hero h1{font-size:5.3vw}}
+@media(max-width:900px){
+.hero .wrap,.walk .split{grid-template-columns:1fr;gap:42px}
+.hero .wrap{padding-block:42px 54px;max-width:590px}
+.hero h1{font-size:clamp(35px,10.8vw,76px)}
+.hero .intro{margin:24px 0;max-width:100%}
+header{padding-block:15px}
+header nav{gap:14px}
+header .cta{padding:9px 12px}
+.hero .buttons{gap:16px}
+.plan{border-radius:15px}
+.detail{padding-top:40px}
+.walk .split p:not(.kicker){margin:17px 0 22px;font-size:17px}
+.rows a{padding:19px 0}
+.faq h2{max-width:100%}
+.gallery figcaption{padding:18px 20px;min-height:132px;font-size:16px}
+.gallery img{aspect-ratio:1.4}
+.controls{top:10px;right:10px}
+.demo{gap:32px}
+}
+@media(max-width:520px){
+.player video{max-width:80%}
+.player{padding-block:28px}
+.hero .buttons{gap:14px}
+.hero .cta{padding-inline:14px}
+.watch{gap:6px}
+.rows small{font-size:14px}
+summary{font-size:18px}
+.pad{padding-block:54px}
+}
+@media(max-width:370px){.hero .buttons .watch span{display:none}.hero .buttons{gap:10px}.hero .cta{padding-inline:10px}header,header nav{gap:9px}.gallery figcaption{min-height:150px}}
+.faq p.kicker{color:var(--accent);margin:0 0 18px}
+.hero .wrap{padding-block:min(5vw,74px) min(6vw,90px)}
+.player video{max-width:84%}
+.gallery figcaption{min-height:calc(4.2em + 67px)}
+@media(min-width:1100px){.gallery figcaption{min-height:calc(2.8em + 67px)}}
+@media(max-width:900px){.hero .wrap{padding-block:34px 44px;gap:28px}}
+@media(max-width:360px){.gallery figcaption{min-height:calc(5.6em + 64px)}}

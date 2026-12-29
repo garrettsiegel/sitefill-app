@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" fill="none" stroke="white">
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke-opacity=".11"/></pattern>
+<pattern id="steps" width="100" height="9" patternUnits="userSpaceOnUse"><path d="M0 0H100"/></pattern>
+<pattern id="cut" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0"/></pattern>
+<g id="cross"><path d="M-7 0H7M0 -7V7"/></g>
+<g id="door"><path d="M0 0V-52M0 -52A52 52 0 0 1 52 0"/></g>
+</defs>
+<rect width="600" height="520" fill="url(#grid)" stroke="none"/>
+<g opacity=".42" transform="rotate(-12 300 260)">
+<path d="M-50 42H700M-50 478H720M40 -60V600M570 -60V600M372 -60V600" stroke-dasharray="18 3 2 3"/>
+<path d="M-40 74H80M168 74H367V-80M367 74H475M545 74H680M536 74V177M536 229V437H333M281 437H78V260H-60M265 74V260H78M536 325H660" stroke-width="6"/>
+<path d="M-40 68H674M-30 80H678M530 77V434H337M542 69V443H333M76 443H281M84 431H281M73 443V266H-30M84 431V267H266V80M-60 254H259V80M362 69V-80M372 69V-80"/>
+<path d="M80 73H168M475 73H545" stroke-width="2"/>
+<use href="#door" transform="translate(536 177) rotate(90)"/><use href="#door" x="281" y="437"/>
+<rect x="440" y="291" width="87" height="138" fill="url(#steps)"/>
+<path d="M485 429V271M478 283 485 271 492 283M438 428V256H529"/>
+<rect x="545" y="328" width="17" height="110" fill="url(#cut)"/>
+<path d="M72 458H542M72 443V472M542 443V472M80 451 65 466M549 451 534 466M40 23H630M365 8V40M534 8V40M358 31 373 16M527 31 542 16M558 75H615M575 75V437M568 82 582 68M568 444 582 430"/>
+<g fill="white" stroke="none" font-family="monospace" font-size="11"><text x="430" y="17">3 600</text><text x="410" y="474">9 400</text></g>
+</g>
+<g opacity=".85"><use href="#cross" x="24" y="24"/><use href="#cross" x="576" y="24"/><use href="#cross" x="24" y="496"/><use href="#cross" x="576" y="496"/></g>
+</svg>
