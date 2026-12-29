@@ -149,3 +149,19 @@ summary{font-size:18px}
 @media(min-width:1100px){.gallery figcaption{min-height:calc(2.8em + 67px)}}
 @media(max-width:900px){.hero .wrap{padding-block:34px 44px;gap:28px}}
 @media(max-width:360px){.gallery figcaption{min-height:calc(5.6em + 64px)}}
+
+/* Keep Apple's artwork unmodified and reserve space before it loads. */
+.store-badge{display:inline-flex;flex:none;align-items:center;border-radius:9px;min-height:44px}
+.store-badge img{display:block;width:156px;height:auto}
+.store-badge:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.end .store-badge{color:white}
+.hint .buttons{margin-block:22px 14px}
+footer .store-badge img,.hint .store-badge img{width:132px}
+@media(max-width:460px){.buttons .store-badge img{width:141px}}
+@media(max-width:360px){.buttons .store-badge img{width:126px}}
+header .cta{white-space:nowrap}
+@media(max-width:360px){
+  header .brand{font-size:19px;gap:5px}
+  header .brand img{width:28px}
+  header .cta{padding-inline:8px}
+}
